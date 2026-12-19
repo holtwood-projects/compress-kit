@@ -23,7 +23,7 @@ style categories and uses semantic versioning for releases.
 
 ### Security
 
-- Refresh documentation dependencies and force the VitePress build chain onto patched Vite 6 / esbuild releases.
+- Refresh documentation dependencies and force the VitePress build chain onto patched Vite 6 / esbuild releases; pin Mermaid's KaTeX dependency to the patched 0.18 line.
 
 ### Changed
 
