@@ -21,6 +21,10 @@ style categories and uses semantic versioning for releases.
 - New FASTQ-style corpus `fastq_10MiB` (150 bp reads, genome-like base distribution), included in benchmarks and CLI smoke tests.
 - **New algorithm LZSS** (`lzss_cpp`, magic `LZS2`): sliding-window dictionary coding with hash-chain matching, fixed O(1) auxiliary memory, coverage in lifecycle tests, CLI smoke, frozen fixtures, and benchmarks.
 
+### Security
+
+- Refresh documentation dependencies and force the VitePress build chain onto patched Vite 6 / esbuild releases.
+
 ### Changed
 
 - Benchmark charts no longer substitute an 8 KiB sample for Range Coder.
